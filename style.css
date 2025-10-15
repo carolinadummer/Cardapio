@@ -1,0 +1,74 @@
+/* Container
+Adiciona efeito de transição á direita
+ao ocultar e exibir od contâiners
+
+Nosso site possui dois containers: um para seleção de itens,
+e outro para a seção "Seu Pedido". Ao clicar no botão 
+"Ver Carrinho", ele oculta o container da seleção de itens 
+e exibe o container "Seu Pedido" */
+
+.container {
+    opacity: 0;
+    visibility: hidden;
+    transform: translateX(100%); /* Começa fora da tela á direita */
+    transition: opacity 0.5s ease-in-out, transform 0.5s ease-in-out, visibility 0s 0.5s;
+    /* transition: <propriedade> <duração> <função> <atraso> */
+}
+
+.container.active {
+    opacity: 1;
+    visibility: visible;
+    transform: translateX(0); /* Move para a posição original */
+    transition: opacity 0.5s ease-in-out, transform 0.5s ease-in-out;
+}
+/* Fim container
+
+/* CSS aplicado aos sabores de cada item
+EX: Dentro da pizza, temos Pizza de Brócolis com Catupiry, entre outros sabores. */
+.row > .col > label {
+    background-color: #f8f9fa;
+    /* Faz a borda do cartão ficar arredondada. */
+    border-radius: 10px;
+    /* Aumenta o espaçamento entre o texto dos cartões e a borda do cartão */
+    padding: 1rem;
+    margin-bottom: 1rem;
+    /* Adiciona suavização para efeitos de transição */
+    transition: transform 0.2s;
+    /* Aumenta o espaçamento entre os cartões */
+    margin-bottom: 1rem;
+}
+
+.row > .col > label:hover {
+    /* Adiciona efeito de levantar o cartão para cima ao passar o mouse sobre ele. */
+    transform: translateY(-5px);
+    /* Altera o cursor do mouse para ponteiro */
+    cursor: pointer;
+}
+.row > .col > label img {
+    /* Define a altura máxima da imagem */
+    max-height: 96px;
+    /* Define a largura mínima da imagem */
+    min-width: 148px;
+}
+
+
+    /* Altera a cor das caixas de seleção para a cor selecionada */
+    .form-check-input:checked {
+        background-color: rgb(6, 152, 250);
+        border-color: rgb(6, 152, 250);
+    }
+
+nav i {
+    /* Aumenta o tamanho do ícone de logo na navbar */
+    font-size: 30px;
+    /* Altera a cor do ícone */
+}
+
+
+.container > .card {
+    /* Aumenta o espaçamento entre os cartões */
+    margin-bottom: 1rem;
+}
+body {
+    background-color: rgb(212, 238, 255);
+}

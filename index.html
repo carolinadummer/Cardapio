@@ -1,0 +1,352 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Cardápio</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link href="style.css" rel="stylesheet">
+    <!-- "Defer" executa o script só depois da página carregar totalmente -->
+    <script src="script.js" defer="defer"></script>
+</head>
+<body>
+    
+    <nav class="navbar bg-body-tertiary mb-4">
+        <div class="container active">
+            <a class="navbar-brand d-flex align-items-center" href="#">
+                <i class="bi bi-house-heart-fill text-primary pe-2"></i>Dummer Pizzaria
+            </a>
+            <div>
+                <a href="#" class="text-primary pe-3 d-sm-inline">Criar conta</a>
+                <button class="btn btn-primary">Entrar</button>
+            </div>
+        </div>
+    </nav>
+    
+    <div class="container active">
+        <div class="card card-category">
+            <div class="card-body">
+                <h2 class="card-title h4">Pizzas Salgadas</h2>
+                <p class="text-muted">Escolha sua pizza favorita!</p>
+                
+                <div class="row">
+                    <div class="col">
+                        <label class="form-check-label d-flex align-items-center justify-content-between card-item">
+                            <div class="card-body">
+                                <h5 class="card-title mb-0">Nenhuma Pizza</h5>
+                                <p class="card-text text-muted mb-0">não selecionar nenhuma pizza salgada.</p>
+                            </div> <!-- .card-body -->
+                            <input class="form-check-input me-2" type="radio" name="pizza" id="pizza-nenhuma" value="pizza-nenhuma">
+                        </label>
+                    </div> <!-- .col -->
+                </div> <!-- .row -->
+                
+                <div class="row">
+                    <div class="col">
+                        <label class="form-check-label d-flex align-items-center justify-content-between card-item">
+                            <div>
+                                <img src="imagens/pizza-brocolis-caboclo.webp" class="img-fluid rounded me-3" alt="pizza-bocolis">
+                            </div>
+                            <div class="card-body">
+                                <h5 class="card-title mb-0">Pizza de Brócolis e Bacon com Catupiry</h5>
+                                <p class="card-text text-muted mb-0">Molho de tomate, Queijo mussarela, Brócolis, Bacon e Catupiry.</p>
+                                <p class="h6 text-primary">R$ 45,00</p>
+                            </div> <!-- .card-body -->
+                            <input class="form-check-input me-2" type="radio" name="pizza" id="pizza-brocolis" value="pizza-brocolis">
+                        </label>
+                    </div> <!-- .col -->
+                </div> <!-- .row -->
+                
+                <div class="row">
+                    <div class="col">
+                        <label class="form-check-label d-flex align-items-center justify-content-between card-item">
+                            <div>
+                                <img src="imagens/file-ao-alho-e-oleo.jpg" class="img-fluid rounded me-3" alt="pizza-file">
+                            </div>
+                            <div class="card-body">
+                                <h5 class="card-title mb-0">Pizza de Filé com Alho</h5>
+                                <p class="card-text text-muted mb-0">Molho de tomate, Queijo mussarela, Filé e Alho.</p>
+                                <p class="h6 text-primary">R$ 46,00</p>
+                            </div> <!-- .card-body -->
+                            <input class="form-check-input me-2" type="radio" name="pizza" id="pizza-file" value="pizza-file">
+                        </label>
+                    </div> <!-- .col -->
+                </div> <!-- .row -->
+                
+                <div class="row">
+                    <div class="col">
+                        <label class="form-check-label d-flex align-items-center justify-content-between card-item">
+                            <div>
+                                <img src="imagens/pizza-lombo.avif" class="img-fluid rounded me-3" alt="pizza-lombo">
+                            </div>
+                            <div class="card-body">
+                                <h5 class="card-title mb-0">Pizza de Lombo com Catupiry</h5>
+                                <p class="card-text text-muted mb-0">Molho de tomate, Queijo mussarela, Lombo Canadense e Catupiry.</p>
+                                <p class="h6 text-primary">R$ 40,00</p>
+                            </div> <!-- .card-body -->
+                            <input class="form-check-input me-2" type="radio" name="pizza" id="pizza-lombo" value="pizza-lombo">
+                        </label>
+                    </div> <!-- .col -->
+                </div> <!-- .row -->
+                
+                <div class="row">
+                    <div class="col">
+                        <label class="form-check-label d-flex align-items-center justify-content-between card-item">
+                            <div>
+                                <img src="imagens/230.Pizza-de-Frango-com-Catupiry.webp" class="img-fluid rounded me-3" alt="pizza-frango">
+                            </div>
+                            <div class="card-body">
+                                <h5 class="card-title mb-0">Pizza de Frango com Catupiry</h5>
+                                <p class="card-text text-muted mb-0">Molho de tomate, Queijo mussarela, Frango e Catupiry.</p>
+                                <p class="h6 text-primary">R$ 48,00</p>
+                            </div> <!-- .card-body -->
+                            <input class="form-check-input me-2" type="radio" name="pizza" id="pizza-frango" value="pizza-frango">
+                        </label>
+                    </div> <!-- .col -->
+                </div> <!-- .row -->
+            </div> <!-- .card-body -->
+        </div> <!-- .card -->
+        
+        <div class="card card-category">
+            <div class="card-body">
+                <h2 class="card-title h4">Pizzas Doces</h2>
+                <p class="text-muted">Escolha sua pizza favorita!</p>
+                
+                <div class="row">
+                    <div class="col">
+                        <label class="form-check-label d-flex align-items-center justify-content-between card-item">
+                            <div class="card-body">
+                                <h5 class="card-title mb-0">Nenhuma Pizza</h5>
+                                <p class="card-text text-muted mb-0">não selecionar nenhuma pizza doce.</p>
+                            </div> <!-- .card-body -->
+                            <input class="form-check-input me-2" type="radio" name="pizza-doce" id="pizza-nenhuma-doce" value="pizza-nenhuma-doce">
+                        </label>
+                    </div> <!-- .col -->
+                </div> <!-- .row -->
+                
+                <div class="row">
+                    <div class="col">
+                        <label class="form-check-label d-flex align-items-center justify-content-between card-item">
+                            <div>
+                                <img src="imagens/chocolate branco.jpg" class="img-fluid rounded me-3" alt="pizza-chocolate">
+                            </div>
+                            <div class="card-body">
+                                <h5 class="card-title mb-0">Pizza de Chocolate Branco</h5>
+                                <p class="card-text text-muted mb-0">Chocolate Branco.</p>
+                                <p class="h6 text-primary">R$ 40,00</p>
+                            </div> <!-- .card-body -->
+                            <input class="form-check-input me-2" type="radio" name="pizza-doce" id="pizza-chocolate" value="pizza-chocolate">
+                        </label>
+                    </div> <!-- .col -->
+                </div> <!-- .row -->
+                
+                <div class="row">
+                    <div class="col">
+                        <label class="form-check-label d-flex align-items-center justify-content-between card-item">
+                            <div>
+                                <img src="imagens/nutella.jpg" class="img-fluid rounded me-3" alt="pizza-nutella">
+                            </div>
+                            <div class="card-body">
+                                <h5 class="card-title mb-0">Pizza de Nutella e Morango</h5>
+                                <p class="card-text text-muted mb-0">Nutella e Morangos.</p>
+                                <p class="h6 text-primary">R$ 60,00</p>
+                            </div> <!-- .card-body -->
+                            <input class="form-check-input me-2" type="radio" name="pizza-doce" id="pizza-nutella" value="pizza-nutella">
+                        </label>
+                    </div> <!-- .col -->
+                </div> <!-- .row -->
+                
+                <div class="row">
+                    <div class="col">
+                        <label class="form-check-label d-flex align-items-center justify-content-between card-item">
+                            <div>
+                                <img src="imagens/morango.jpg" class="img-fluid rounded me-3" alt="pizza-morango">
+                            </div>
+                            <div class="card-body">
+                                <h5 class="card-title mb-0">Pizza de Chocolate Branco com Morango</h5>
+                                <p class="card-text text-muted mb-0">Chocolate Branco e Morangos.</p>
+                                <p class="h6 text-primary">R$ 50,00</p>
+                            </div> <!-- .card-body -->
+                            <input class="form-check-input me-2" type="radio" name="pizza-doce" id="pizza-chocolate" value="pizza-chocolate">
+                        </label>
+                    </div> <!-- .col -->
+                </div> <!-- .row -->
+                
+                <div class="row">
+                    <div class="col">
+                        <label class="form-check-label d-flex align-items-center justify-content-between card-item">
+                            <div>
+                                <img src="imagens/kitkat.webp" class="img-fluid rounded me-3" alt="pizza-kitkat">
+                            </div>
+                            <div class="card-body">
+                                <h5 class="card-title mb-0">Pizza de KitKat</h5>
+                                <p class="card-text text-muted mb-0">KitKats e Chocolate.</p>
+                                <p class="h6 text-primary">R$ 48,00</p>
+                            </div> <!-- .card-body -->
+                            <input class="form-check-input me-2" type="radio" name="pizza-doce" id="pizza-kitkat" value="pizza-kitkat">
+                        </label>
+                    </div> <!-- .col -->
+                </div> <!-- .row -->
+                
+            </div> <!-- .card-body -->
+        </div> <!-- .card -->
+        <div class="card card-category">
+            <div class="card-body">
+                <h2 class="card-title h4">Bebidas</h2>
+                <p class="text-muted">Escolha sua bebida favorita!</p>
+                
+                <div class="row">
+                    <div class="col">
+                        <label class="form-check-label d-flex align-items-center justify-content-between card-item">
+                            <div class="card-body">
+                                <h5 class="card-title mb-0">Nenhuma Bebida</h5>
+                                <p class="card-text text-muted mb-0">não selecionar nenhuma bebida.</p>
+                            </div> <!-- .card-body -->
+                            <input class="form-check-input me-2" type="radio" name="bebida" id="bebida-nenhuma" value="bebida-nenhuma">
+                        </label>
+                    </div> <!-- .col -->
+                </div> <!-- .row -->
+                
+                <div class="row">
+                    <div class="col">
+                        <label class="form-check-label d-flex align-items-center justify-content-between card-item">
+                            <div>
+                                <img src="imagens/sprite.jpg" class="img-fluid rounded me-3" alt="bebida-sprite">
+                            </div>
+                            <div class="card-body">
+                                <h5 class="card-title mb-0">Sprite</h5>
+                                <p class="card-text text-muted mb-0">Lata 350ml</p>
+                                <p class="h6 text-primary">R$7,00</p>
+                            </div> <!-- .card-body -->
+                            <input class="form-check-input me-2" type="radio" name="bebida" id="bebida-sprite" value="bebida-sprite">
+                        </label>
+                    </div> <!-- .col -->
+                </div> <!-- .row -->
+                
+                <div class="row">
+                    <div class="col">
+                        <label class="form-check-label d-flex align-items-center justify-content-between card-item">
+                            <div>
+                                <img src="imagens/pepsi-refri.webp" class="img-fluid rounded me-3" alt="bebida-pepsi">
+                            </div>
+                            <div class="card-body">
+                                <h5 class="card-title mb-0">Pepsi</h5>
+                                <p class="card-text text-muted mb-0">Lata 350ml</p>
+                                <p class="h6 text-primary">R$ 6,00</p>
+                            </div> <!-- .card-body -->
+                            <input class="form-check-input me-2" type="radio" name="bebida" id="bebida-pepsi" value="bebida-pepsi">
+                        </label>
+                    </div> <!-- .col -->
+                </div> <!-- .row -->
+                
+                <div class="row">
+                    <div class="col">
+                        <label class="form-check-label d-flex align-items-center justify-content-between card-item">
+                            <div>
+                                <img src="imagens/embalagem-de-guarana-antarctica-zero-tem-novo-visual.png" width="155" class="img-fluid rounded me-3" alt="bebida-guarana">
+                            </div>
+                            <div class="card-body">
+                                <h5 class="card-title mb-0">Guaraná Antárctica</h5>
+                                <p class="card-text text-muted mb-0">Lata 350ml</p>
+                                <p class="h6 text-primary">R$ 6,00</p>
+                            </div> <!-- .card-body -->
+                            <input class="form-check-input me-2" type="radio" name="bebida" id="bebida-guarana" value="bebida-guarana">
+                        </label>
+                    </div> <!-- .col -->
+                </div> <!-- .row -->
+                
+                <div class="row">
+                    <div class="col">
+                        <label class="form-check-label d-flex align-items-center justify-content-between card-item">
+                            <div>
+                                <img src="imagens/coca-cola.jpg" class="img-fluid rounded me-3" alt="bebida-coca">
+                            </div>
+                            <div class="card-body">
+                                <h5 class="card-title mb-0">Coca-Cola</h5>
+                                <p class="card-text text-muted mb-0">Lata 350ml</p>
+                                <p class="h6 text-primary">R$ 8,00</p>
+                            </div> <!-- .card-body -->
+                            <input class="form-check-input me-2" type="radio" name="bebida" id="bebida-coca" value="bebida-coca">
+                        </label>
+                    </div> <!-- .col -->
+                </div> <!-- .row -->
+            </div> <!-- .card-body -->
+        </div> <!-- .card -->
+        
+        
+        <!-- Alinha o botão de "Ver Carrinho" á esquerda -->
+        <div class="d-flex justify-content-end">
+            <a href="#" class="btn btn-primary btn-lg rounded-pill btn-checkout mb-3 disabled" onclick="exibirContainer(this)">
+                <i class="bi bi-cart-fill me-2"></i> Ver Carrinho (R$ 0,00)
+            </a>
+        </div> <!-- .d-flex -->
+        
+        
+    </div><!-- .container-->
+    
+    <!-- Adiciona um novo container com espaçamento vertical (y) de "5" em relação ao container anterior -->
+    <div class="container my-5 fixed-top">
+        <!-- Dentro do container, sempre criamos uma linha (row) o "justify-content-center" centraliza o conteúdo da linha na tela -->
+        <div class="row justify-content-center">
+            <!-- Cria um container que ocupa metade da tela (6) em computadores e tablets ocupa uma porção maior da tela (8) -->
+            <!-- Lembrando que pode ter até 12 colunas por linha -->
+            <div class="col-md-8 col-lg-6">
+                <a class="btn btn-primary btn-lg rounded-pill mb-3" onclick="exibirContainer(this)">
+                    <i class="bi bi-arrow-left"></i>Voltar
+                </a>
+                
+                <!-- Cria um subtítulo (h2) centralizado (text-center) adiciona um espaçamento de baixo de "4" (mb-4) afim de afastar o subtítulo do cartão debaixo -->
+                <h2 class="text-center mb-4">Seu Pedido</h2>
+                
+                <!-- Cria um novo cartão (card) com espaçamento de baixo de "4" (mb-4) em relação ao cartão debaixo  -->
+                <div class="card mb-4">
+                    <!-- Cria o cabeçalho do cartão (card-header) com fundo cinza (bg-light) -->
+                    <div class="card-header bg-light">
+                        <!-- Cria um subtítulo "h5" sem espaçamento na parte de baixo (mb-0) -->
+                        <h5 class="mb-0">Itens</h5>
+                    </div>
+                    <!-- Cria uma lista vazia (os itens serão adicionados á lista via JavaScript á medida em que os sabores são selecionados) -->
+                    <ul class="list-group list-group-flush" id="itens-recibo">
+                        
+                    </ul>
+                </div>
+                
+                <div class="card mb-4">
+                    <div class="card-body">
+                        <h5 class="card-title">Cupom de Desconto</h5>
+                        <div class="input-group mb-3">
+                            <input type="text" class="form-control" id="cupom-codigo" placeholder="Digite seu cupom" onkeydown="aplicaCupomDesconto(event)">
+                            <button class="btn btn-primary" type="button" id="btn-cupom-aplicar" onclick="atualizaCupomDesconto()">Aplicar</button>
+                        </div>
+                        <div id="cupom-mensagem" class="text-danger small"></div>
+                    </div>
+                </div>
+                
+                <div class="card">
+                    <div class="card-body">
+                        <div class="d-flex justify-content-between mb-2">
+                            <span>Subtotal</span>
+                            <span id="subtotal">R$ 0,00</span>
+                        </div>
+                        <div class="d-flex justify-content-between mb-2">
+                            <span>Taxa de Entrega</span>
+                            <span id="taxa-entrega">R$ 5,00</span>
+                        </div>
+                        <div class="d-flex justify-content-between mb-3 text-success">
+                            <span>Desconto do Cupom</span>
+                            <span id="cupom-desconto">- R$ 0,00</span>
+                        </div>
+                        <hr>
+                        <div class="d-flex justify-content-between fs-4 fw-bold">
+                            <span>Total</span>
+                            <span id="valor-total">R$ 0,00</span>
+                        </div>
+                    </div>
+                </div>
+            </div> <!-- .col -->
+        </div> <!-- .row -->
+    </div> <!-- .container -->
+</body>
+</html>
